@@ -1,3 +1,8 @@
+---
+contributors:
+  - mohitpundir
+---
+
 <div class="nb-header"><a href="https://colab.research.google.com/github/smec-ethz/tatva-docs/blob/main/notebooks/examples/euler_bernoulli_2d_beam.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a><a href="/assets/notebooks/examples/euler_bernoulli_2d_beam.ipynb" download="euler_bernoulli_2d_beam.ipynb" class="nb-download-btn"><svg class="nb-download-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 16l-6-6 1.41-1.41L11 13.17V4h2v9.17l3.59-3.58L18 11l-6 6z"/><path d="M5 18h14v2H5z"/></svg> Download</a></div>
 
 # 2D Euler-Bernoulli Beam
@@ -599,7 +604,7 @@ The plots below show that our custom `tatva` element matches the theoretical val
     plt.show()
     ```
 
-![png](euler_bernoulli_2d_beam_files/euler_bernoulli_2d_beam_26_0.png)
+![png](euler_bernoulli_2d_beam_files/euler_bernoulli_2d_beam_27_0.png)
 
 
 ```python

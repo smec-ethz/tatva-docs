@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block content %}
+  {{ super() }}
+  {% if page and page.meta and page.meta.contributors %}
+    <aside class="nb-contributors nb-contributors--mobile" aria-label="Contributors">
+      {% include "partials/contributors.html" %}
+    </aside>
+  {% endif %}
+{% endblock %}

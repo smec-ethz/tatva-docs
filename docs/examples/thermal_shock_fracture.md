@@ -1,3 +1,8 @@
+---
+contributors:
+  - mohitpundir
+---
+
 <div class="nb-header"><a href="https://colab.research.google.com/github/smec-ethz/tatva-docs/blob/main/notebooks/examples/thermal_shock_fracture.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a><a href="/assets/notebooks/examples/thermal_shock_fracture.ipynb" download="thermal_shock_fracture.ipynb" class="nb-download-btn"><svg class="nb-download-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 16l-6-6 1.41-1.41L11 13.17V4h2v9.17l3.59-3.58L18 11l-6 6z"/><path d="M5 18h14v2H5z"/></svg> Download</a></div>
 
 # Thermal-Shock Fracture
@@ -167,7 +172,7 @@ plt.show()
 
 
     
-![png](thermal_shock_fracture_files/thermal_shock_fracture_6_1.png)
+![png](thermal_shock_fracture_files/thermal_shock_fracture_7_1.png)
     
 
 
@@ -4391,7 +4396,7 @@ We plot the results. Notice how the cracks (Field $d$) initiate at the boundarie
     plt.show()
     ```
 
-![png](thermal_shock_fracture_files/thermal_shock_fracture_30_0.png)
+![png](thermal_shock_fracture_files/thermal_shock_fracture_31_0.png)
 
 
 ```python

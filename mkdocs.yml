@@ -8,6 +8,7 @@ copyright: Copyright &copy; 2026 ETH Zurich (SMEC)
 
 theme:
   name: material
+  custom_dir: overrides
   features:
     - header-autohide # header disappears when scrolling down
     - announce.dismiss
@@ -132,6 +133,18 @@ extra:
 
   tags:
     default: default
+
+  # Reusable contributor registry (referenced by handle in page frontmatter)
+  contributors:
+    mohitpundir:
+      name: Mohit Pundir
+      github: mohitpundir
+    zrlf:
+      name: Flavio Lorez
+      github: zrlf
+    rlazomolina:
+      name: Raul Lazo Molina
+      github: rlazomolina
 
 nav:
   - Home: "index.md"
