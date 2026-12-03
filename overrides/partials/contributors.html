@@ -1,0 +1,40 @@
+{% if page and page.meta and page.meta.contributors %}
+  {% set registry = config.extra.contributors if (config.extra and config.extra.contributors) else {} %}
+  <div class="nb-contributors__title">Contributors</div>
+  <ul class="nb-contributors__list">
+    {% for entry in page.meta.contributors %}
+      {% if entry is mapping %}
+        {% set github = entry.github | d("", true) %}
+        {% set name = entry.name | d(github, true) %}
+        {% set avatar = entry.avatar | d(("https://github.com/" ~ github ~ ".png?size=64") if github else "", true) %}
+      {% else %}
+        {% if entry in registry %}
+          {% set person = registry[entry] %}
+          {% set github = person.github | d(entry, true) %}
+          {% set name = person.name | d(github, true) %}
+          {% set avatar = person.avatar | d("https://github.com/" ~ github ~ ".png?size=64", true) %}
+        {% else %}
+          {% set github = entry %}
+          {% set name = entry %}
+          {% set avatar = "https://github.com/" ~ entry ~ ".png?size=64" %}
+        {% endif %}
+      {% endif %}
+      <li>
+        {% if github %}
+          <a class="nb-contributor" href="https://github.com/{{ github }}" target="_blank" rel="noopener noreferrer">
+        {% else %}
+          <span class="nb-contributor">
+        {% endif %}
+        {% if avatar %}
+          <img class="nb-contributor__avatar" src="{{ avatar }}" alt="{{ name }}" loading="lazy" width="24" height="24">
+        {% endif %}
+        <span class="nb-contributor__name">{{ name }}</span>
+        {% if github %}
+          </a>
+        {% else %}
+          </span>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{% endif %}

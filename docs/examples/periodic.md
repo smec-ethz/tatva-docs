@@ -1,3 +1,8 @@
+---
+contributors:
+  - mohitpundir
+---
+
 <div class="nb-header"><a href="https://colab.research.google.com/github/smec-ethz/tatva-docs/blob/main/notebooks/examples/periodic.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a><a href="/assets/notebooks/examples/periodic.ipynb" download="periodic.ipynb" class="nb-download-btn"><svg class="nb-download-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 16l-6-6 1.41-1.41L11 13.17V4h2v9.17l3.59-3.58L18 11l-6 6z"/><path d="M5 18h14v2H5z"/></svg> Download</a></div>
 
 # Matching & Non-matching periodic BCs
@@ -247,7 +252,7 @@ plt.show()
 
 
     
-![png](periodic_files/periodic_11_0.png)
+![png](periodic_files/periodic_12_0.png)
     
 
 
@@ -441,7 +446,7 @@ plt.spy(sparsity, markersize=0.1, color="black")
 
 
     
-![png](periodic_files/periodic_18_1.png)
+![png](periodic_files/periodic_19_1.png)
     
 
 
@@ -809,7 +814,7 @@ animation.save(
 
 
     
-![png](periodic_files/periodic_25_0.png)
+![png](periodic_files/periodic_26_0.png)
     
 
 
