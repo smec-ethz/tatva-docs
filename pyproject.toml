@@ -24,3 +24,7 @@ dependencies = [
     "ruff>=0.15.8",
     "zensical==0.0.37",
 ]
+
+[tool.setuptools]
+packages = []
+py-modules = []
